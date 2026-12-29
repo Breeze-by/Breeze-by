@@ -9,7 +9,6 @@
 <p align="center">
   <a href="mailto:baoy25@m.fudan.edu.cn"><img src="./profile/mail.png" height="30" alt="baoy25@m.fudan.edu.cn"></a>
   <a href="https://space.bilibili.com/313529037"><img src="./profile/bili.png" height="30" alt="Bilibili 个人空间"></a>
-  <a href="https://www.bilibili.com/video/BV1Vd846yEPq/"><img src="./profile/play.png" height="30" alt="星云 EGA 与雷达与我 · 赛场实录"></a>
 </p>
 
 ## 👋 关于我 · About me
@@ -18,7 +17,7 @@
 
 - **2025 赛季**　我参与了星云 EGA 的组建，从电控组员做起，后来担任电控组长。
 - **2026 赛季**　我担任战队队长，负责全队的日常管理与统筹，也参与了雷达电磁波解析系统的开发。
-- **现在**　我在研究机器人无线通信。最近在仿真里让三台机器人一起探索未知环境，看看当 Wi-Fi 变得拥挤时，哪些消息可以少发，又不会耽误它们协作建图。
+- **现在**　我在研究机器人无线通信。
 
 ## 📡 从赛场到代码 · RoboMaster
 
